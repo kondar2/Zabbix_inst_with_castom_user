@@ -1,0 +1,3 @@
+@echo off
+sc sdset "Zabbix Agent 2" D:(A;;CCLCSWRPWPDTLOCRRC;;;SY)(A;;CCDCLCSWRPWPDTLOCRSDRCWDWO;;;BA)(A;;CCLCSWLOCRRC;;;IU)(A;;CCLCSWLOCRRC;;;SU)(A;;CR;;;AU)(A;;CCLCSWRPWPDTLOCRRC;;;PU)(A;;RPWPDTLO;;;%1)S:(AU;FA;CCDCLCSWRPWPDTLOCRSDRCWDWO;;;WD)
+sc.exe config "Zabbix Agent 2" obj= ".\ZabbixUser" password= "Eq!*V@T8y0z_.B:ZH"
